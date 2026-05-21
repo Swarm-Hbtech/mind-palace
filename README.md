@@ -169,3 +169,7 @@ MIT
 ---
 
 *"An expert is someone who has made every possible mistake in a narrow field. Record those mistakes — and your agent becomes the expert."*
+
+---
+
+Related: [agent-memory-os](https://github.com/Swarm-Hbtech/agent-memory-os) (7-layer durable memory architecture — the storage layer that Mind Palace maintains)
